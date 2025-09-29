@@ -1,0 +1,14 @@
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\bin\Debug\net9.0\ICLExplorationofMultidimensionalArrays.exe
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\bin\Debug\net9.0\ICLExplorationofMultidimensionalArrays.deps.json
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\bin\Debug\net9.0\ICLExplorationofMultidimensionalArrays.runtimeconfig.json
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\bin\Debug\net9.0\ICLExplorationofMultidimensionalArrays.dll
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\bin\Debug\net9.0\ICLExplorationofMultidimensionalArrays.pdb
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\ICLExplorationofMultidimensionalArrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\ICLExplorationofMultidimensionalArrays.AssemblyInfoInputs.cache
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\ICLExplorationofMultidimensionalArrays.AssemblyInfo.cs
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\ICLExplorationofMultidimensionalArrays.csproj.CoreCompileInputs.cache
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\ICLExplorationofMultidimensionalArrays.dll
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\refint\ICLExplorationofMultidimensionalArrays.dll
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\ICLExplorationofMultidimensionalArrays.pdb
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\ICLExplorationofMultidimensionalArrays.genruntimeconfig.cache
+C:\Main\Classwork\FA-CSC-210-H102\ICLExplorationofMultidimensionalArrays\obj\Debug\net9.0\ref\ICLExplorationofMultidimensionalArrays.dll
